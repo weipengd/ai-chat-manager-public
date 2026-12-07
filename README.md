@@ -8,7 +8,7 @@ AI Chat Manager is a free-to-install Chrome extension for ChatGPT, Google Gemini
 
 **[Get AI Chat Manager on the Chrome Web Store](https://chromewebstore.google.com/detail/ncbdlelbfajalkgpllpnjcajhpjiefen)** | [Privacy policy](PRIVACY.md) | [Product roadmap](ROADMAP.md) | [Help and feedback](SUPPORT.md)
 
-> Initial release: the Chrome Web Store listing may be unavailable until publication. The link above is the product's intended direct store address.
+> Initial release: the Chrome Web Store listing may be unavailable until publication. The link above is the product's intended direct store address. You can also [search for AI Chat Manager in the store](https://chromewebstore.google.com/search/AI%20Chat%20Manager).
 
 No additional account. No developer-operated chat upload server. No external AI API key.
 
