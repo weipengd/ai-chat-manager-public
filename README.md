@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/store-icon-128.png" width="84" alt="AI Chat Manager logo"></p>
+
 # AI Chat Manager – Timeline, Search & Knowledge
 
 **Stop scrolling. Find your AI chats. Save answers you can reuse.**
