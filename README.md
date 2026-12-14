@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/store-icon-128.png" width="84" alt="AI Chat Manager logo"></p>
 
-# AI Chat Manager – Timeline, Search & Knowledge
+# ChatGPT Timeline, Search, Export & Knowledge (Claude & Gemini)
 
 **Stop scrolling. Find your AI chats. Save answers you can reuse.**
 
@@ -8,7 +8,7 @@ AI Chat Manager is a free-to-install Chrome extension for ChatGPT, Google Gemini
 
 **[Get AI Chat Manager on the Chrome Web Store](https://chromewebstore.google.com/detail/ncbdlelbfajalkgpllpnjcajhpjiefen)** | [Privacy policy](PRIVACY.md) | [Product roadmap](ROADMAP.md) | [Help and feedback](SUPPORT.md)
 
-> Initial release: the Chrome Web Store listing may be unavailable until publication. The link above is the product's intended direct store address. You can also [search for AI Chat Manager in the store](https://chromewebstore.google.com/search/AI%20Chat%20Manager).
+> Published on the Chrome Web Store as **ChatGPT Timeline, Search, Export & Knowledge (Claude & Gemini)**. AI Chat Manager is the product's documentation name. [Open the official listing](https://chromewebstore.google.com/detail/chatgpt-timeline-search-e/ncbdlelbfajalkgpllpnjcajhpjiefen?utm_source=github&utm_medium=referral&utm_campaign=readme_install_v1).
 
 No additional account. No developer-operated chat upload server. No external AI API key.
 
@@ -52,7 +52,7 @@ See the [privacy policy](PRIVACY.md) for details and limitations.
 
 ## Get started
 
-1. [Open the Chrome Web Store listing](https://chromewebstore.google.com/detail/ncbdlelbfajalkgpllpnjcajhpjiefen) and install when available.
+1. [Open the Chrome Web Store listing](https://chromewebstore.google.com/detail/ncbdlelbfajalkgpllpnjcajhpjiefen) and install the extension.
 2. Open ChatGPT, Gemini or Claude. Enable automatic saving on the welcome page if desired.
 3. Use the timeline to navigate, the sidebar to search and the knowledge library to organize and reuse answers.
 
