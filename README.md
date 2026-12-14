@@ -30,6 +30,8 @@ Create a reusable prompt library for coding, research, writing and daily workflo
 
 ## Export your AI conversations
 
+[Step-by-step guide: export ChatGPT, Gemini and Claude conversations to Markdown](guides/export-ai-conversations-to-markdown.md).
+
 Export available chats to Markdown, HTML or JSON, copy formatted text and create local backups. Use saved content for documentation, research and task handoffs.
 
 ## Private by design
